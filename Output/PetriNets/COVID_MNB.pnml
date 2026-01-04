@@ -1,0 +1,574 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="imdf_net_1767449722.7199414" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>imdf_net_1767449722.7199414</text>
+    </name>
+    <page id="n0">
+      <place id="p_27">
+        <name>
+          <text>p_27</text>
+        </name>
+      </place>
+      <place id="p_29">
+        <name>
+          <text>p_29</text>
+        </name>
+      </place>
+      <place id="p_36">
+        <name>
+          <text>p_36</text>
+        </name>
+      </place>
+      <place id="p_16">
+        <name>
+          <text>p_16</text>
+        </name>
+      </place>
+      <place id="p_3">
+        <name>
+          <text>p_3</text>
+        </name>
+      </place>
+      <place id="p_10">
+        <name>
+          <text>p_10</text>
+        </name>
+      </place>
+      <place id="p_11">
+        <name>
+          <text>p_11</text>
+        </name>
+      </place>
+      <place id="p_14">
+        <name>
+          <text>p_14</text>
+        </name>
+      </place>
+      <place id="p_19">
+        <name>
+          <text>p_19</text>
+        </name>
+      </place>
+      <place id="p_21">
+        <name>
+          <text>p_21</text>
+        </name>
+      </place>
+      <place id="p_23">
+        <name>
+          <text>p_23</text>
+        </name>
+      </place>
+      <place id="p_24">
+        <name>
+          <text>p_24</text>
+        </name>
+      </place>
+      <place id="p_40">
+        <name>
+          <text>p_40</text>
+        </name>
+      </place>
+      <place id="p_26">
+        <name>
+          <text>p_26</text>
+        </name>
+      </place>
+      <place id="p_22">
+        <name>
+          <text>p_22</text>
+        </name>
+      </place>
+      <place id="p_38">
+        <name>
+          <text>p_38</text>
+        </name>
+      </place>
+      <place id="p_8">
+        <name>
+          <text>p_8</text>
+        </name>
+      </place>
+      <place id="p_32">
+        <name>
+          <text>p_32</text>
+        </name>
+      </place>
+      <place id="p_15">
+        <name>
+          <text>p_15</text>
+        </name>
+      </place>
+      <place id="p_18">
+        <name>
+          <text>p_18</text>
+        </name>
+      </place>
+      <place id="p_12">
+        <name>
+          <text>p_12</text>
+        </name>
+      </place>
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="p_5">
+        <name>
+          <text>p_5</text>
+        </name>
+      </place>
+      <place id="p_4">
+        <name>
+          <text>p_4</text>
+        </name>
+      </place>
+      <place id="p_6">
+        <name>
+          <text>p_6</text>
+        </name>
+      </place>
+      <place id="p_7">
+        <name>
+          <text>p_7</text>
+        </name>
+      </place>
+      <place id="p_25">
+        <name>
+          <text>p_25</text>
+        </name>
+      </place>
+      <place id="p_9">
+        <name>
+          <text>p_9</text>
+        </name>
+      </place>
+      <place id="p_28">
+        <name>
+          <text>p_28</text>
+        </name>
+      </place>
+      <place id="p_20">
+        <name>
+          <text>p_20</text>
+        </name>
+      </place>
+      <place id="p_34">
+        <name>
+          <text>p_34</text>
+        </name>
+      </place>
+      <place id="p_37">
+        <name>
+          <text>p_37</text>
+        </name>
+      </place>
+      <place id="p_31">
+        <name>
+          <text>p_31</text>
+        </name>
+      </place>
+      <place id="p_33">
+        <name>
+          <text>p_33</text>
+        </name>
+      </place>
+      <transition id="22f25bf2-7a16-4973-a444-d5dd8c3d07ea">
+        <name>
+          <text>Medication Reconciliation (procedure)</text>
+        </name>
+      </transition>
+      <transition id="skip_18">
+        <name>
+          <text>skip_18</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f5d3b834-d1e7-4f64-a059-60b04bd66be0"/>
+      </transition>
+      <transition id="3a0f1011-d635-4027-9570-80d164c4f6f5">
+        <name>
+          <text>Placing subject in prone position (procedure)</text>
+        </name>
+      </transition>
+      <transition id="074a3443-ddaf-4407-ae76-51e5811857d1">
+        <name>
+          <text>Pelvis X-ray</text>
+        </name>
+      </transition>
+      <transition id="skip_23">
+        <name>
+          <text>skip_23</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="84857bfb-ab33-4370-96e7-594745444ad1"/>
+      </transition>
+      <transition id="skip_14">
+        <name>
+          <text>skip_14</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="cc2d9d46-c313-4a89-8c21-d6e1846d740e"/>
+      </transition>
+      <transition id="1cf3277b-c157-43da-9845-9977aa8f5888">
+        <name>
+          <text>Electrical cardioversion</text>
+        </name>
+      </transition>
+      <transition id="skip_6">
+        <name>
+          <text>skip_6</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="64c66eee-2122-413a-9fc7-ccc6183e8112"/>
+      </transition>
+      <transition id="tauSplit_8">
+        <name>
+          <text>tauSplit_8</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f336c2c1-bf6b-4294-9415-989c0f3e9223"/>
+      </transition>
+      <transition id="35f97c40-bfb0-470e-8bdd-f3982cc5eaaa">
+        <name>
+          <text>Suture open wound</text>
+        </name>
+      </transition>
+      <transition id="f2b9e924-2190-487f-9dd3-c006102b0e12">
+        <name>
+          <text>Excision of breast tissue (procedure)</text>
+        </name>
+      </transition>
+      <transition id="init_loop_3">
+        <name>
+          <text>init_loop_3</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2bbe775b-e406-4d29-9da3-a39a192ef3aa"/>
+      </transition>
+      <transition id="tauJoin_9">
+        <name>
+          <text>tauJoin_9</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f6d3877b-94e7-4dee-a823-ec384b88b91b"/>
+      </transition>
+      <transition id="skip_7">
+        <name>
+          <text>skip_7</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a280e023-dee8-425b-b06f-edf0fe15c08d"/>
+      </transition>
+      <transition id="ff1dc655-3fc5-4461-9bf4-b57f4fb18e16">
+        <name>
+          <text>Mammography (procedure)</text>
+        </name>
+      </transition>
+      <transition id="dcab7cc7-48df-4462-8dbc-5d4192a0ca3d">
+        <name>
+          <text>Transthoracic three dimensional ultrasonography of heart (procedure)</text>
+        </name>
+      </transition>
+      <transition id="048f6e0d-cf2a-45e8-a6e9-daf690ea1587">
+        <name>
+          <text>Manual pelvic examination (procedure)</text>
+        </name>
+      </transition>
+      <transition id="52b2b1df-376e-4187-98cc-c4db1da5945e">
+        <name>
+          <text>Transthoracic echocardiography</text>
+        </name>
+      </transition>
+      <transition id="8374a070-3347-43c1-be86-13e939a86722">
+        <name>
+          <text>Rectal polypectomy</text>
+        </name>
+      </transition>
+      <transition id="14289e6f-5145-4f84-9c86-60b2d826f636">
+        <name>
+          <text>Spirometry (procedure)</text>
+        </name>
+      </transition>
+      <transition id="90a874aa-6047-4473-8446-71f346ea660d">
+        <name>
+          <text>Bone immobilization</text>
+        </name>
+      </transition>
+      <transition id="skip_22">
+        <name>
+          <text>skip_22</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="42029c31-6723-4e14-843f-e45c174311aa"/>
+      </transition>
+      <transition id="40d53540-2cf6-4c0c-a6ac-2b9a2919bfed">
+        <name>
+          <text>Oxygen administration by mask (procedure)</text>
+        </name>
+      </transition>
+      <transition id="51170992-fe2e-497d-94d8-df5e0eec9b00">
+        <name>
+          <text>Pulmonary rehabilitation (regime/therapy)</text>
+        </name>
+      </transition>
+      <transition id="skip_16">
+        <name>
+          <text>skip_16</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="461923f9-ff1a-44af-90c5-73355680d06b"/>
+      </transition>
+      <transition id="skip_2">
+        <name>
+          <text>skip_2</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d4892e9b-8564-498e-bbba-bebb2b90e930"/>
+      </transition>
+      <transition id="skip_5">
+        <name>
+          <text>skip_5</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="18989c76-7cda-4650-9811-0ff9652e0e58"/>
+      </transition>
+      <transition id="bd17a54e-cc49-4f4f-9bb2-e844ce6fec63">
+        <name>
+          <text>Teleradiotherapy procedure (procedure)</text>
+        </name>
+      </transition>
+      <transition id="skip_1">
+        <name>
+          <text>skip_1</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="28266b20-1565-4325-96fc-fa78354b9685"/>
+      </transition>
+      <transition id="898f19eb-036d-4a50-b2aa-f4650e912ce6">
+        <name>
+          <text>Measurement of respiratory function (procedure)</text>
+        </name>
+      </transition>
+      <transition id="d9237be8-8bae-45dc-9833-08f651ca4dfa">
+        <name>
+          <text>Ultrasonography of bilateral breasts (procedure)</text>
+        </name>
+      </transition>
+      <transition id="8c6eb3dd-e99b-412c-aa11-a2e3852894c0">
+        <name>
+          <text>Screening mammography (procedure)</text>
+        </name>
+      </transition>
+      <transition id="12449830-e392-4d55-92c8-0fca2129870f">
+        <name>
+          <text>Biopsy of breast (procedure)</text>
+        </name>
+      </transition>
+      <transition id="3fc3343a-0f76-47a5-a118-9d7dd190d30b">
+        <name>
+          <text>Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization (procedure)</text>
+        </name>
+      </transition>
+      <transition id="496fd597-5ce8-4526-862c-39333aaaa2d9">
+        <name>
+          <text>Human epidermal growth factor receptor 2 gene detection by immunohistochemistry (procedure)</text>
+        </name>
+      </transition>
+      <transition id="tauSplit_12">
+        <name>
+          <text>tauSplit_12</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6c3fb14d-3b07-42ac-b82e-82466984ef1c"/>
+      </transition>
+      <transition id="3f368fa3-0dcd-4fc2-9922-bc40c274581a">
+        <name>
+          <text>Screening for occult blood in feces (procedure)</text>
+        </name>
+      </transition>
+      <transition id="6c391062-c21f-48b7-b432-82fa32409eaa">
+        <name>
+          <text>Admission to orthopedic department</text>
+        </name>
+      </transition>
+      <transition id="skip_17">
+        <name>
+          <text>skip_17</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="996e4569-25bf-479f-b5da-18bd373bfacd"/>
+      </transition>
+      <transition id="skip_21">
+        <name>
+          <text>skip_21</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6ec40927-f5f7-4719-9653-2c29a6f2b4f3"/>
+      </transition>
+      <transition id="c765b9c0-f799-4d60-bafc-0b8da20f89b0">
+        <name>
+          <text>Cytopathology procedure  preparation of smear  genital source (procedure)</text>
+        </name>
+      </transition>
+      <transition id="d0ecff09-9e15-4e17-95d2-cfeea8a0291e">
+        <name>
+          <text>Plain chest X-ray (procedure)</text>
+        </name>
+      </transition>
+      <transition id="tauJoin_13">
+        <name>
+          <text>tauJoin_13</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1c9bf47c-a2ed-40c8-b9b2-9edc79879668"/>
+      </transition>
+      <transition id="09aa7b72-57eb-4198-a063-67b5d556a5ed">
+        <name>
+          <text>Upper arm X-ray</text>
+        </name>
+      </transition>
+      <transition id="dbf1fcac-130a-445d-89f4-91d3e64045ed">
+        <name>
+          <text>Excision of axillary lymph node (procedure)</text>
+        </name>
+      </transition>
+      <transition id="a49ac633-9a9c-4fc3-8032-85d2115d0dac">
+        <name>
+          <text>Face mask (physical object)</text>
+        </name>
+      </transition>
+      <transition id="7f2b3393-914e-460c-a4fe-832f2072e38b">
+        <name>
+          <text>Insertion of subcutaneous contraceptive</text>
+        </name>
+      </transition>
+      <transition id="c59bd820-789f-475d-b2e9-367d6f49b98f">
+        <name>
+          <text>Plain chest X-ray</text>
+        </name>
+      </transition>
+      <transition id="skip_15">
+        <name>
+          <text>skip_15</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="5b0df5a4-e19f-4821-8dd1-316dc4a531b2"/>
+      </transition>
+      <transition id="aa7d10c3-4b74-4e7d-b0f4-cb8e34b4eb42">
+        <name>
+          <text>Replacement of contraceptive intrauterine device</text>
+        </name>
+      </transition>
+      <transition id="da7c0ebf-2f0b-45e2-886e-5efb3a939557">
+        <name>
+          <text>Bone density scan (procedure)</text>
+        </name>
+      </transition>
+      <arc id="1951033439760" source="p_34" target="d0ecff09-9e15-4e17-95d2-cfeea8a0291e"/>
+      <arc id="1951033442000" source="p_38" target="3a0f1011-d635-4027-9570-80d164c4f6f5"/>
+      <arc id="1951033438032" source="p_14" target="074a3443-ddaf-4407-ae76-51e5811857d1"/>
+      <arc id="1951033390608" source="ff1dc655-3fc5-4461-9bf4-b57f4fb18e16" target="p_16"/>
+      <arc id="1951033431568" source="p_27" target="da7c0ebf-2f0b-45e2-886e-5efb3a939557"/>
+      <arc id="1951033379856" source="35f97c40-bfb0-470e-8bdd-f3982cc5eaaa" target="p_3"/>
+      <arc id="1951033387024" source="p_12" target="skip_5"/>
+      <arc id="1951033429008" source="14289e6f-5145-4f84-9c86-60b2d826f636" target="p_26"/>
+      <arc id="1951033426960" source="tauSplit_12" target="p_22"/>
+      <arc id="1951033430032" source="p_24" target="skip_14"/>
+      <arc id="1951033435152" source="p_19" target="7f2b3393-914e-460c-a4fe-832f2072e38b"/>
+      <arc id="1951033478544" source="skip_5" target="p_11"/>
+      <arc id="1951033476816" source="skip_23" target="sink"/>
+      <arc id="1951033388624" source="p_3" target="skip_7"/>
+      <arc id="1951033389136" source="p_3" target="tauSplit_8"/>
+      <arc id="1951033385552" source="init_loop_3" target="p_11"/>
+      <arc id="1951033434704" source="p_19" target="skip_17"/>
+      <arc id="1951033390160" source="p_16" target="tauJoin_9"/>
+      <arc id="1951033431120" source="p_28" target="90a874aa-6047-4473-8446-71f346ea660d"/>
+      <arc id="1951033434192" source="skip_16" target="p_19"/>
+      <arc id="1951033382480" source="3fc3343a-0f76-47a5-a118-9d7dd190d30b" target="p_7"/>
+      <arc id="1951033379408" source="898f19eb-036d-4a50-b2aa-f4650e912ce6" target="p_3"/>
+      <arc id="1951033380432" source="source" target="8c6eb3dd-e99b-412c-aa11-a2e3852894c0"/>
+      <arc id="1951033382992" source="p_7" target="496fd597-5ce8-4526-862c-39333aaaa2d9"/>
+      <arc id="1951033436624" source="3f368fa3-0dcd-4fc2-9922-bc40c274581a" target="p_32"/>
+      <arc id="1951033432656" source="p_29" target="c765b9c0-f799-4d60-bafc-0b8da20f89b0"/>
+      <arc id="1951033478352" source="c59bd820-789f-475d-b2e9-367d6f49b98f" target="sink"/>
+      <arc id="1951033442128" source="3a0f1011-d635-4027-9570-80d164c4f6f5" target="p_37"/>
+      <arc id="1951033438160" source="074a3443-ddaf-4407-ae76-51e5811857d1" target="p_33"/>
+      <arc id="1951033427600" source="p_22" target="22f25bf2-7a16-4973-a444-d5dd8c3d07ea"/>
+      <arc id="1951033431696" source="da7c0ebf-2f0b-45e2-886e-5efb3a939557" target="p_25"/>
+      <arc id="1951033384080" source="p_9" target="f2b9e924-2190-487f-9dd3-c006102b0e12"/>
+      <arc id="1951033391248" source="p_18" target="tauJoin_9"/>
+      <arc id="1951033430160" source="skip_14" target="p_27"/>
+      <arc id="1951033432208" source="p_27" target="048f6e0d-cf2a-45e8-a6e9-daf690ea1587"/>
+      <arc id="1951033430672" source="p_24" target="09aa7b72-57eb-4198-a063-67b5d556a5ed"/>
+      <arc id="1951033435280" source="7f2b3393-914e-460c-a4fe-832f2072e38b" target="p_18"/>
+      <arc id="1951033478800" source="d0ecff09-9e15-4e17-95d2-cfeea8a0291e" target="p_36"/>
+      <arc id="1951033477136" source="p_10" target="1cf3277b-c157-43da-9845-9977aa8f5888"/>
+      <arc id="1951033478672" source="skip_21" target="p_36"/>
+      <arc id="1951033380560" source="8c6eb3dd-e99b-412c-aa11-a2e3852894c0" target="p_4"/>
+      <arc id="1951033388752" source="skip_7" target="p_14"/>
+      <arc id="1951033381072" source="p_4" target="d9237be8-8bae-45dc-9833-08f651ca4dfa"/>
+      <arc id="1951033426640" source="tauJoin_13" target="p_21"/>
+      <arc id="1951033431248" source="90a874aa-6047-4473-8446-71f346ea660d" target="p_27"/>
+      <arc id="1951033383632" source="p_8" target="dbf1fcac-130a-445d-89f4-91d3e64045ed"/>
+      <arc id="1951033383120" source="496fd597-5ce8-4526-862c-39333aaaa2d9" target="p_8"/>
+      <arc id="1951033387728" source="p_12" target="skip_6"/>
+      <arc id="1951033432784" source="c765b9c0-f799-4d60-bafc-0b8da20f89b0" target="p_25"/>
+      <arc id="1951033438480" source="p_33" target="6c391062-c21f-48b7-b432-82fa32409eaa"/>
+      <arc id="1951033476240" source="p_37" target="skip_22"/>
+      <arc id="1951033427728" source="22f25bf2-7a16-4973-a444-d5dd8c3d07ea" target="p_23"/>
+      <arc id="1951033384208" source="f2b9e924-2190-487f-9dd3-c006102b0e12" target="p_3"/>
+      <arc id="1951033384720" source="p_3" target="skip_2"/>
+      <arc id="1951033478928" source="tauSplit_8" target="p_20"/>
+      <arc id="1951033432336" source="048f6e0d-cf2a-45e8-a6e9-daf690ea1587" target="p_29"/>
+      <arc id="1951033433360" source="p_21" target="skip_15"/>
+      <arc id="1951033392912" source="p_20" target="dcab7cc7-48df-4462-8dbc-5d4192a0ca3d"/>
+      <arc id="1951033389840" source="tauSplit_8" target="p_15"/>
+      <arc id="1951033430800" source="09aa7b72-57eb-4198-a063-67b5d556a5ed" target="p_28"/>
+      <arc id="1951033436944" source="p_32" target="8374a070-3347-43c1-be86-13e939a86722"/>
+      <arc id="1951033477264" source="1cf3277b-c157-43da-9845-9977aa8f5888" target="sink"/>
+      <arc id="1951033475536" source="p_37" target="skip_21"/>
+      <arc id="1951033477776" source="p_10" target="52b2b1df-376e-4187-98cc-c4db1da5945e"/>
+      <arc id="1951033434832" source="skip_17" target="p_18"/>
+      <arc id="1951033441552" source="p_36" target="40d53540-2cf6-4c0c-a6ac-2b9a2919bfed"/>
+      <arc id="1951033435856" source="p_14" target="skip_18"/>
+      <arc id="1951033381200" source="d9237be8-8bae-45dc-9833-08f651ca4dfa" target="p_5"/>
+      <arc id="1951033426256" source="p_20" target="tauSplit_12"/>
+      <arc id="1951033386320" source="p_11" target="bd17a54e-cc49-4f4f-9bb2-e844ce6fec63"/>
+      <arc id="1951033427280" source="p_23" target="tauJoin_13"/>
+      <arc id="1951033381712" source="p_5" target="12449830-e392-4d55-92c8-0fca2129870f"/>
+      <arc id="1951033383760" source="dbf1fcac-130a-445d-89f4-91d3e64045ed" target="p_9"/>
+      <arc id="1951033377104" source="source" target="skip_1"/>
+      <arc id="1951033387856" source="skip_6" target="p_10"/>
+      <arc id="1951033429328" source="p_26" target="51170992-fe2e-497d-94d8-df5e0eec9b00"/>
+      <arc id="1951033438608" source="6c391062-c21f-48b7-b432-82fa32409eaa" target="p_31"/>
+      <arc id="1951033439120" source="p_31" target="a49ac633-9a9c-4fc3-8032-85d2115d0dac"/>
+      <arc id="1951033437392" source="p_14" target="aa7d10c3-4b74-4e7d-b0f4-cb8e34b4eb42"/>
+      <arc id="1951033476368" source="skip_22" target="p_10"/>
+      <arc id="1951033379728" source="source" target="35f97c40-bfb0-470e-8bdd-f3982cc5eaaa"/>
+      <arc id="1951033378704" source="skip_1" target="p_3"/>
+      <arc id="1951033384848" source="skip_2" target="p_10"/>
+      <arc id="1951033428368" source="p_25" target="tauJoin_13"/>
+      <arc id="1951033428880" source="p_24" target="14289e6f-5145-4f84-9c86-60b2d826f636"/>
+      <arc id="1951033479056" source="skip_15" target="p_20"/>
+      <arc id="1951033393040" source="dcab7cc7-48df-4462-8dbc-5d4192a0ca3d" target="p_21"/>
+      <arc id="1951033390480" source="p_15" target="ff1dc655-3fc5-4461-9bf4-b57f4fb18e16"/>
+      <arc id="1951033437072" source="8374a070-3347-43c1-be86-13e939a86722" target="p_31"/>
+      <arc id="1951033477904" source="52b2b1df-376e-4187-98cc-c4db1da5945e" target="p_40"/>
+      <arc id="1951033441680" source="40d53540-2cf6-4c0c-a6ac-2b9a2919bfed" target="p_38"/>
+      <arc id="1951033476688" source="p_10" target="skip_23"/>
+      <arc id="1951033435984" source="skip_18" target="p_31"/>
+      <arc id="1951033434064" source="p_21" target="skip_16"/>
+      <arc id="1951033385424" source="p_3" target="init_loop_3"/>
+      <arc id="1951033389520" source="tauJoin_9" target="p_14"/>
+      <arc id="1951033382352" source="p_6" target="3fc3343a-0f76-47a5-a118-9d7dd190d30b"/>
+      <arc id="1951033386448" source="bd17a54e-cc49-4f4f-9bb2-e844ce6fec63" target="p_12"/>
+      <arc id="1951033381840" source="12449830-e392-4d55-92c8-0fca2129870f" target="p_6"/>
+      <arc id="1951033379280" source="source" target="898f19eb-036d-4a50-b2aa-f4650e912ce6"/>
+      <arc id="1951033428048" source="tauSplit_12" target="p_24"/>
+      <arc id="1951033429456" source="51170992-fe2e-497d-94d8-df5e0eec9b00" target="p_25"/>
+      <arc id="1951033436496" source="p_14" target="3f368fa3-0dcd-4fc2-9922-bc40c274581a"/>
+      <arc id="1951033439248" source="a49ac633-9a9c-4fc3-8032-85d2115d0dac" target="p_34"/>
+      <arc id="1951033478224" source="p_40" target="c59bd820-789f-475d-b2e9-367d6f49b98f"/>
+      <arc id="1951033437520" source="aa7d10c3-4b74-4e7d-b0f4-cb8e34b4eb42" target="p_31"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

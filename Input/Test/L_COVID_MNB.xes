@@ -1,0 +1,3733 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<log xes.version="1849-2016" xes.features="nested-attributes" xmlns="http://www.xes-standard.org/">
+	<extension name="Concept" prefix="concept" uri="http://www.xes-standard.org/concept.xesext" />
+	<extension name="Time" prefix="time" uri="http://www.xes-standard.org/time.xesext" />
+	<string key="origin" value="csv" />
+	<trace>
+		<string key="concept:name" value="0" />
+		<event>
+			<int key="CaseID" value="0" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="0" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="0" />
+			<string key="concept:name" value="Electrical cardioversion" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="0" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="0" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="1" />
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="1" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="2" />
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:31+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="2" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:32+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="3" />
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Insertion of endotracheal tube (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Hemodialysis (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Hemodialysis (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:31+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Hemodialysis (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:32+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:33+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Hemodialysis (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:34+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:35+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Hemodialysis (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:36+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:37+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="3" />
+			<string key="concept:name" value="Hemodialysis (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:38+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="4" />
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Electrical cardioversion" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="4" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="5" />
+		<event>
+			<int key="CaseID" value="5" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="5" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="5" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="5" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="5" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="12" />
+		<event>
+			<int key="CaseID" value="12" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="12" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="12" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="12" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="12" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="22" />
+		<event>
+			<int key="CaseID" value="22" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="22" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="22" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="22" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="22" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="6" />
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Screening mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Ultrasonography of bilateral breasts (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Biopsy of breast (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Human epidermal growth factor receptor 2 gene detection by immunohistochemistry (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Sentinel lymph node biopsy (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Excision of sentinel lymph node (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Lumpectomy of breast (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:31+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:32+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:33+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:34+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:35+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:36+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:37+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:38+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:39+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:40+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:41+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:42+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="6" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:43+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="7" />
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Spirometry (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="7" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="8" />
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Screening mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Ultrasonography of bilateral breasts (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Biopsy of breast (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Human epidermal growth factor receptor 2 gene detection by immunohistochemistry (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Excision of breast tissue (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:31+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:32+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:33+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:34+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:35+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:36+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:37+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:38+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:39+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Teleradiotherapy procedure (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:40+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:41+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:42+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:43+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:44+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:45+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:46+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:47+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:48+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:49+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:50+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:51+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:52+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:53+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:54+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:55+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:56+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:57+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:58+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:59+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:01:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:01:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:01:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:01:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:01:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:01:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="8" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:01:06+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="9" />
+		<event>
+			<int key="CaseID" value="9" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="9" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="9" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="9" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="9" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="9" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="9" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="10" />
+		<event>
+			<int key="CaseID" value="10" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="10" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="10" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="10" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="17" />
+		<event>
+			<int key="CaseID" value="17" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="17" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="17" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="17" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="19" />
+		<event>
+			<int key="CaseID" value="19" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="19" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="19" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="19" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="34" />
+		<event>
+			<int key="CaseID" value="34" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="34" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="34" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="34" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="11" />
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="11" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="13" />
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="13" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:31+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="14" />
+		<event>
+			<int key="CaseID" value="14" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="14" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="14" />
+			<string key="concept:name" value="Electrical cardioversion" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="14" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="15" />
+		<event>
+			<int key="CaseID" value="15" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="15" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="15" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="15" />
+			<string key="concept:name" value="Colonoscopy" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="15" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="15" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="16" />
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Ankle X-ray" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Bone immobilization" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="16" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="18" />
+		<event>
+			<int key="CaseID" value="18" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="18" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="18" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="18" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="18" />
+			<string key="concept:name" value="Measurement of respiratory function (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="18" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="20" />
+		<event>
+			<int key="CaseID" value="20" />
+			<string key="concept:name" value="Measurement of respiratory function (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="20" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="20" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="20" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="20" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="21" />
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Echocardiography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Insertion of biventricular implantable cardioverter defibrillator" />
+			<date key="time:timestamp" value="1900-01-01T00:00:31+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="21" />
+			<string key="concept:name" value="Catheter ablation of tissue of heart" />
+			<date key="time:timestamp" value="1900-01-01T00:00:32+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="23" />
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="23" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="24" />
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:31+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:32+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Insertion of endotracheal tube (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:33+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:34+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:35+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:36+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Controlled ventilation procedure and therapy  initiation and management (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:37+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Removal of endotracheal tube (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:38+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="24" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:39+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="25" />
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="25" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="26" />
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="26" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="27" />
+		<event>
+			<int key="CaseID" value="27" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="27" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="27" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="27" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="28" />
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="28" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="29" />
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="29" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="30" />
+		<event>
+			<int key="CaseID" value="30" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="30" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="30" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="30" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="31" />
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="31" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="32" />
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Colonoscopy" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Screening for occult blood in feces (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Rectal polypectomy" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="32" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="33" />
+		<event>
+			<int key="CaseID" value="33" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="33" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="33" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="33" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="33" />
+			<string key="concept:name" value="Suture open wound" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="35" />
+		<event>
+			<int key="CaseID" value="35" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="35" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="36" />
+		<event>
+			<int key="CaseID" value="36" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="36" />
+			<string key="concept:name" value="Bone density scan (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="36" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="37" />
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:25+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:26+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:27+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:28+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Manual pelvic examination (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:29+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="37" />
+			<string key="concept:name" value="Cytopathology procedure  preparation of smear  genital source (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:30+00:00" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="38" />
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Mammography (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:00+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Face mask (physical object)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:01+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Plain chest X-ray (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:02+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:03+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:04+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:05+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:06+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:07+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:08+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:09+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:10+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:11+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:12+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:13+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:14+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:15+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:16+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:17+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:18+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:19+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:20+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Oxygen administration by mask (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:21+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Placing subject in prone position (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:22+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Electrical cardioversion" />
+			<date key="time:timestamp" value="1900-01-01T00:00:23+00:00" />
+		</event>
+		<event>
+			<int key="CaseID" value="38" />
+			<string key="concept:name" value="Medication Reconciliation (procedure)" />
+			<date key="time:timestamp" value="1900-01-01T00:00:24+00:00" />
+		</event>
+	</trace>
+</log>

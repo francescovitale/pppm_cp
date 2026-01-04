@@ -1,0 +1,18 @@
+=== xgboost Privacy-Aware ===
+accuracy: 0.8641
+precision_macro: 0.6023
+recall_macro: 0.6318
+f1_macro: 0.6147
+
+=== xgboost Non-Privacy-Aware ===
+accuracy: 0.8913
+precision_macro: 0.7353
+recall_macro: 0.7123
+f1_macro: 0.7198
+
+=== Fitness-Only ===
+accuracy: 0.2663
+precision_macro: 0.0444
+recall_macro: 0.1667
+f1_macro: 0.0701
+

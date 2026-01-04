@@ -1,0 +1,18 @@
+=== random_forest Privacy-Aware ===
+accuracy: 0.6603
+precision_macro: 0.5644
+recall_macro: 0.6065
+f1_macro: 0.5669
+
+=== random_forest Non-Privacy-Aware ===
+accuracy: 0.4477
+precision_macro: 0.4203
+recall_macro: 0.3977
+f1_macro: 0.3401
+
+=== Fitness-Only ===
+accuracy: 0.0570
+precision_macro: 0.0095
+recall_macro: 0.1667
+f1_macro: 0.0180
+

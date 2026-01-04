@@ -1,0 +1,18 @@
+=== logistic Privacy-Aware ===
+accuracy: 0.6810
+precision_macro: 0.4718
+recall_macro: 0.5193
+f1_macro: 0.4908
+
+=== logistic Non-Privacy-Aware ===
+accuracy: 0.6240
+precision_macro: 0.4137
+recall_macro: 0.4116
+f1_macro: 0.3700
+
+=== Fitness-Only ===
+accuracy: 0.1153
+precision_macro: 0.0192
+recall_macro: 0.1667
+f1_macro: 0.0344
+
